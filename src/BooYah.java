@@ -1,13 +1,15 @@
 public class BooYah {
     public static void booloop(){
-        for(int i =0; i < 9999; i++) {
+        for(int i =0; i < 299; i++) {
             System.out.println("Boo!");
+            try { Thread.sleep((long)(Math.random() * 100)); } catch(InterruptedException x) {}
         }
     }
 
     public static void yahloop(){
-        for(int i = 0; i < 9999; i++) {
+        for(int i = 0; i < 299; i++) {
             System.out.println("Yah!");
+            try { Thread.sleep((long)(Math.random() * 100)); } catch(InterruptedException x) {}
         }
     }
 
